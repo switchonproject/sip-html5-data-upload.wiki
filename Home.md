@@ -8,10 +8,17 @@ http://www.water-switch-on.eu/sip-webclient/odrtool/
 
 4 different upload modes available:
 
-    1.	Upload a normal dataset (e.g. *.CSV file) => the dataset will be stored on storage server
-    2.	Upload a normal dataset with a corresponding shapefile => the dataset will be stored on GeoServer with WFS access.
-    3.	Upload a netCDF file => the dataset will be stored on Thredds with OpenDAP access.
-    4.	Upload a geo-referenced image (ex: GeoTiff) => the dataset will be stored on GeoServer with WCS access.
+    1. Upload a normal dataset (e.g. *.CSV file) 
+    2. Upload a normal dataset with a corresponding shapefile 
+    3. Upload a netCDF file 
+    4. Upload a geo-referenced image (ex: GeoTiff)
+
+With different containers or storage options: 
+
+    1. The dataset will be stored on storage server.
+    2. The dataset will be stored on GeoServer with WFS access.
+    3. The dataset will be stored on Thredds with OpenDAP access.
+    4. The dataset will be stored on GeoServer with WCS access.
 
 ## User Guide
 
